@@ -23,8 +23,6 @@ staticfiles/
 static_root/
 
 # ── Environment variables ─────────────────────────────────────
-.env
-.env.*
 !.env.example
 
 # ── Distribution / Packaging ─────────────────────────────────
@@ -42,7 +40,6 @@ htmlcov/
 .pytest_cache/
 
 # ── IDEs & Editors ────────────────────────────────────────────
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -57,3 +54,5 @@ desktop.ini
 # ── Migrations (keep these tracked) ──────────────────────────
 # !*/migrations/*.py
 # !*/migrations/__init__.py
+config.bat
+node_modules
